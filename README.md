@@ -1,7 +1,7 @@
 Aplicativo SEWOM (Rastreador de Caminhadas e Segurança Feminina)
 
 * **Aluna:** Letícia dos Santos Ramos
-* **Matrícula:** [INSIRA SUA MATRÍCULA AQUI]
+* **CURSO DE DESENVOLVIMENTO ANDROID**
 * **Data de entrega:** 10/12/2026
 
 ## 1. Justificativa da Escolha do Tema
